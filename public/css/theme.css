@@ -1,0 +1,151 @@
+/* GreenLedger Elegant Wood + Green Theme */
+:root{
+  /* Greens */
+  --agri-50:#f0fdf4;--agri-100:#dcfce7;--agri-200:#bbf7d0;--agri-300:#86efac;--agri-400:#4ade80;--agri-500:#22c55e;--agri-600:#16a34a;--agri-700:#15803d;--agri-800:#166534;--agri-900:#14532d;
+  /* Woods */
+  --wood-50:#faf6f1;--wood-100:#f3e8dc;--wood-200:#ead7c4;--wood-300:#d8b99a;--wood-400:#c2926a;--wood-500:#a56f3b;--wood-600:#8a582b;--wood-700:#6b4523;--wood-800:#4a2f18;--wood-900:#2d1c0f;
+  /* Very light brown background */
+  --cream-50:#fefcf9;--cream-100:#fdf8f0;--cream-200:#faf0e1;--cream-300:#f5e4d1;
+  /* Neutrals */
+  --neutral-50:#ffffff;--neutral-100:#f9fafb;--neutral-200:#f3f4f6;--neutral-300:#e5e7eb;--neutral-400:#d1d5db;--neutral-700:#374151;--neutral-800:#1f2937;
+  /* Accents */
+  --leaf-300:#86efac;--leaf-500:#22c55e;--wood-accent:#a56f3b;--paper:#fbf9f6;
+}
+
+/* Primary buttons - GREEN for save/add actions */
+.btn-primary{background-image:linear-gradient(135deg,var(--agri-600),var(--agri-700));color:#fff!important;border-radius:1rem;padding:.7rem 1.15rem;box-shadow:0 6px 16px rgba(34,197,94,.25);transition:transform .18s ease,box-shadow .18s ease,filter .18s ease}
+.btn-primary:hover{filter:saturate(1.05);transform:translateY(-2px);box-shadow:0 12px 28px rgba(22,163,74,.28)}
+
+/* Secondary buttons - ELEGANT BROWN for edit/modify actions */
+.btn-secondary{background-color:#fff!important;color:var(--wood-800)!important;border:1px solid var(--wood-400);border-radius:1rem;padding:.55rem 1rem;transition:all .18s ease}
+.btn-secondary:hover{background-color:var(--wood-100)!important;transform:translateY(-2px);box-shadow:0 8px 20px rgba(17,24,39,.10)}
+
+/* Links accent */
+a.link-primary{color:var(--agri-600)!important}
+a.link-primary:hover{color:var(--agri-900)!important}
+
+/* Force all button colors - NO BLUE - Use elegant brown instead */
+.bg-indigo-600{background-color:var(--wood-600)!important}
+.hover\:bg-indigo-500:hover{background-color:var(--wood-500)!important}
+.text-indigo-600{color:var(--wood-700)!important}
+.hover\:text-indigo-900:hover{color:var(--wood-900)!important}
+.ring-indigo-600{--tw-ring-color:var(--wood-600)!important}
+.focus\:ring-indigo-600:focus{--tw-ring-color:var(--wood-600)!important}
+.border-indigo-600{border-color:var(--wood-600)!important}
+
+/* Force all blue classes to elegant brown */
+.bg-blue-600{background-color:var(--wood-600)!important}
+.bg-blue-500{background-color:var(--wood-500)!important}
+.bg-blue-700{background-color:var(--wood-700)!important}
+.hover\:bg-blue-500:hover{background-color:var(--wood-500)!important}
+.hover\:bg-blue-600:hover{background-color:var(--wood-600)!important}
+.hover\:bg-blue-700:hover{background-color:var(--wood-700)!important}
+.text-blue-600{color:var(--wood-600)!important}
+.text-blue-700{color:var(--wood-700)!important}
+.border-blue-600{border-color:var(--wood-600)!important}
+
+/* Cards polish */
+.card{background:#fff;border:1px solid var(--wood-200);border-radius:1rem;box-shadow:0 10px 22px rgba(0,0,0,.06)}
+
+/* Background - VERY LIGHT BROWN */
+.bg-app{background:linear-gradient(180deg,var(--cream-50) 0%,var(--cream-100) 60%,var(--cream-50) 100%)!important}
+.hero{background:linear-gradient(120deg, rgba(34,197,94,.08), rgba(34,197,94,.04)); border:1px solid var(--wood-200)}
+
+/* Navigation - elegant wood */
+.nav-agri{background:linear-gradient(180deg,var(--wood-700),var(--wood-800))!important;backdrop-filter:saturate(115%) blur(8px);border-bottom:1px solid rgba(255,255,255,.10)!important}
+.nav-agri .nav-link{color:#fdfcf9;transition:color .15s ease,transform .15s ease}
+.nav-agri .nav-link:hover{color:#ffffff;transform:translateY(-1px)}
+
+/* Tables elegant */
+.table-agri thead th{background:var(--wood-100)!important;color:var(--wood-800)!important}
+.table-agri tbody tr{transition:background-color .15s ease}
+.table-agri tbody tr:hover{background-color:var(--cream-50)}
+
+/* Headings elegant */
+h1,h2,h3{color:var(--wood-900);letter-spacing:-.01em}
+
+/* Form elements */
+input[type="text"],input[type="email"],input[type="password"],input[type="number"],select,textarea{
+  border:1px solid var(--wood-300); border-radius:.5rem; padding:.5rem .75rem; outline:none;
+}
+input:focus,select:focus,textarea:focus{border-color:var(--agri-600); box-shadow:0 0 0 4px rgba(34,197,94,.14)}
+/* Fix Chrome autofill blue */
+input:-webkit-autofill{ -webkit-box-shadow: 0 0 0px 1000px #ffffff inset; -webkit-text-fill-color:#111827; }
+
+/* Cards */
+.card{box-shadow:0 10px 15px -3px rgba(0,0,0,.06),0 4px 6px -4px rgba(0,0,0,.06)}
+
+/* Login hero */
+.login-hero{min-height:80vh}
+.hero{background:
+  radial-gradient(60% 40% at 15% 20%, rgba(34,197,94,.10), rgba(34,197,94,0) 60%),
+  linear-gradient(120deg, rgba(34,197,94,.08), rgba(34,197,94,.04));
+  border:1px solid var(--wood-200);
+}
+
+/* Chips & badges */
+.badge{display:inline-flex;align-items:center;gap:.35rem;border-radius:999px;padding:.2rem .5rem;font-size:.75rem}
+.badge-green{background:rgba(34,197,94,.12);color:var(--agri-700);border:1px solid rgba(34,197,94,.22)}
+.badge-amber{background:rgba(165,111,59,.12);color:var(--wood-700);border:1px solid rgba(165,111,59,.28)}
+
+/* RED for delete/alerts */
+.bg-red-600{background-color:#dc2626!important}
+.hover\:bg-red-700:hover{background-color:#b91c1c!important}
+.text-red-600{color:#dc2626!important}
+.bg-red-50{background-color:#fef2f2!important}
+.text-red-700{color:#b91c1c!important}
+.bg-red-100{background-color:#fee2e2!important}
+.text-red-800{color:#991b1b!important}
+
+/* BROWN for edit/modify buttons */
+.bg-amber-600{background-color:var(--wood-600)!important}
+.hover\:bg-amber-700:hover{background-color:var(--wood-700)!important}
+.text-amber-600{color:var(--wood-600)!important}
+.bg-amber-50{background-color:var(--wood-50)!important}
+.text-amber-700{color:var(--wood-700)!important}
+/* FORCE ALL BUTTONS - NO BLUE ANYWHERE */
+/*button[class*="bg-indigo"], button[class*="bg-blue"], 
+a[class*="bg-indigo"], a[class*="bg-blue"],
+.btn-primary, .btn-secondary,
+[class*="bg-indigo-600"], [class*="bg-blue-600"],
+[class*="bg-indigo-500"], [class*="bg-blue-500"] {
+  background-color: var(--agri-600) !important;
+  color: white !important;
+}
+
+/* Hover states */
+/*button[class*="hover:bg-indigo"], button[class*="hover:bg-blue"],
+a[class*="hover:bg-indigo"], a[class*="hover:bg-blue"],
+[class*="hover:bg-indigo-500"]:hover, [class*="hover:bg-blue-500"]:hover {
+  background-color: var(--agri-500) !important;
+}
+
+/* Text colors */
+/*[class*="text-indigo"], [class*="text-blue"] {
+  color: var(--agri-600) !important;
+}
+
+/* SEULEMENT les boutons Ajouter, Enregistrer, Modifier en vert */
+button[type="submit"],
+input[type="submit"],
+.btn-primary,
+a[href*="create"],
+a[href*="store"],
+a[href*="edit"],
+a[href*="update"] {
+  background-color: var(--agri-600) !important;
+  color: white !important;
+}
+
+/* Hover pour ces boutons spécifiques */
+button[type="submit"]:hover,
+input[type="submit"]:hover,
+.btn-primary:hover,
+a[href*="create"]:hover,
+a[href*="store"]:hover,
+a[href*="edit"]:hover,
+a[href*="update"]:hover {
+  background-color: var(--agri-500) !important;
+}
+
+
